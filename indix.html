@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مواظبة — صدقة جارية عن أ/ محمود علي عبد المولى</title>
+  <style>
+    :root {
+      --bg-1: #091512;
+      --bg-2: #0f241e;
+      --accent: #10b981;
+      --accent-bright: #6ee7b7;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+      --gold: #eab308;
+      --gold-bright: #fde68a;
+      --gold-soft: rgba(234, 179, 8, 0.14);
+      --panel: rgba(13, 27, 23, 0.88);
+      --panel-2: rgba(20, 39, 33, 0.9);
+      --text: #eef3f0;
+      --muted: #a6b9b1;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(110, 231, 183, 0.32);
+    }
+
+    body[data-theme="sanctuary"] {
+      --bg-1: #081410;
+      --bg-2: #0e241d;
+      --accent: #10b981;
+      --accent-bright: #6ee7b7;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+      --panel: rgba(12, 25, 21, 0.88);
+      --panel-2: rgba(19, 38, 32, 0.9);
+      --border-strong: rgba(110, 231, 183, 0.32);
+    }
+
+    body[data-theme="eyecomfort"] {
+      --bg-1: #16130e;
+      --bg-2: #221d15;
+      --accent: #d97706;
+      --accent-bright: #fcd34d;
+      --accent-soft: rgba(217, 119, 6, 0.15);
+      --panel: rgba(31, 26, 19, 0.92);
+      --panel-2: rgba(42, 36, 27, 0.94);
+      --text: #efe9dc;
+      --muted: #b8ad99;
+      --border: rgba(252, 211, 77, 0.1);
+      --border-strong: rgba(252, 211, 77, 0.28);
+    }
+
+    body[data-theme="qiyam"] {
+      --bg-1: #090e1a;
+      --bg-2: #121d36;
+      --accent: #38bdf8;
+      --accent-bright: #93c5fd;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --panel: rgba(13, 21, 38, 0.88);
+      --panel-2: rgba(20, 32, 56, 0.9);
+      --border-strong: rgba(147, 197, 253, 0.3);
+    }
+
+    body[data-theme="dome"] {
+      --bg-1: #171209;
+      --bg-2: #291f10;
+      --accent: #f59e0b;
+      --accent-bright: #fde68a;
+      --accent-soft: rgba(245, 158, 11, 0.15);
+      --panel: rgba(25, 20, 11, 0.89);
+      --panel-2: rgba(38, 30, 16, 0.92);
+      --border-strong: rgba(253, 230, 138, 0.32);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.65;
+      padding-bottom: 64px;
+      background-color: var(--bg-1);
+      background-image:
+        radial-gradient(circle at 50% -10%, var(--accent-soft), transparent 58%),
+        linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg width='92' height='92' viewBox='0 0 92 92' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Cpolygon points='46,5 58,30 86,30 63,48 72,76 46,60 20,76 29,48 6,30 34,30'/%3E%3Ccircle cx='46' cy='46' r='15'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 92px 92px;
+    }
+
+    .waqf-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(9, 18, 15, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-strong);
+      padding: 10px 18px;
+    }
+
+    .waqf-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .waqf-dedication {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+    }
+
+    .waqf-side-eng {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--accent-bright);
+      background: var(--accent-soft);
+      border: 1px solid var(--border-strong);
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+      margin: 20px auto 0;
+      padding: 0 16px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.24);
+    }
+
+    .top-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h1 {
+      font-size: 1.32rem;
+      font-weight: 800;
+    }
+
+    .sub-caption {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .actions-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    select, button, input[type="number"] {
+      font-family: inherit;
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 13px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+
+    select, button {
+      cursor: pointer;
+    }
+
+    select:hover, button:hover, input[type="number"]:focus {
+      border-color: var(--border-strong);
+      outline: none;
+    }
+
+    select option, select optgroup {
+      background: #10201b;
+      color: #eef3f0;
+    }
+
+    button.active {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold-bright);
+    }
+
+    button.primary {
+      background: var(--accent-soft);
+      border-color: var(--border-strong);
+      color: var(--accent-bright);
+    }
+
+    .themes-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .theme-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.81rem;
+    }
+
+    .theme-pill.selected {
+      background: var(--accent-soft);
+      border-color: var(--accent-bright);
+      color: var(--accent-bright);
+    }
+
+    .next-panel {
+      margin-top: 14px;
+      padding: 15px 18px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--accent-soft), rgba(0, 0, 0, 0.2));
+      border: 1px solid var(--border-strong);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .next-label {
+      font-size: 0.82rem;
+      color: var(--accent-bright);
+      font-weight: 700;
+    }
+
+    .next-name {
+      font-size: 1.32rem;
+      font-weight: 800;
+    }
+
+    .clock-box {
+      font-size: 1.45rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--gold-bright);
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--border);
+      padding: 8px 15px;
+      border-radius: 13px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .stat-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--accent-bright);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-card.gold .stat-num {
+      color: var(--gold-bright);
+    }
+
+    .stat-title {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .progress-box {
+      margin-top: 14px;
+      background: var(--panel-2);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .track {
+      height: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-bright));
+      transition: width 0.25s ease;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .tab-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn.active-tab {
+      background: var(--accent-soft);
+      border-color: var(--accent-bright);
+      color: var(--accent-bright);
+    }
+
+    .days-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+    }
+
+    .day-btn {
+      flex: 0 0 auto;
+      padding: 8px 12px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+    }
+
+    .day-btn.selected {
+      background: var(--accent-soft);
+      border-color: var(--accent-bright);
+      color: var(--accent-bright);
+    }
+
+    .prayers-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .prayer-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 16px;
+      border-radius: 15px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .prayer-item.done {
+      background: var(--accent-soft);
+      border-color: var(--border-strong);
+    }
+
+    .prayer-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .check-circle {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      border: 1.5px solid var(--muted);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+    }
+
+    .prayer-item.done .check-circle {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #052e16;
+    }
+
+    .adjust-grid {
+      display: grid;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .adjust-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .adjust-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .adjust-controls input[type="number"] {
+      width: 78px;
+      text-align: center;
+      padding: 7px 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mini-btn {
+      padding: 6px 10px;
+      font-size: 0.82rem;
+    }
+
+    .adhkar-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .dhikr-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px;
+    }
+
+    .dhikr-ar {
+      font-size: 1.06rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .dhikr-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .dhikr-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tasbih-panel {
+      text-align: center;
+      padding: 20px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .tasbih-num {
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      font-variant-numeric: tabular-nums;
+      margin: 12px 0;
+    }
+
+    .tasbih-main-btn {
+      width: 100%;
+      max-width: 320px;
+      padding: 15px 20px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      border-radius: 16px;
+      background: var(--accent-soft);
+      border-color: var(--border-strong);
+      color: var(--accent-bright);
+    }
+
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 14px;
+    }
+
+    .dua-card {
+      background: linear-gradient(135deg, var(--gold-soft), rgba(0, 0, 0, 0.2));
+      border: 1px solid rgba(253, 230, 138, 0.32);
+      border-radius: 20px;
+      padding: 18px;
+    }
+
+    .dua-body {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+      margin-bottom: 12px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .muted-note {
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    @media (max-width: 720px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .bottom-grid {
+        grid-template-columns: 1fr;
+      }
+      .waqf-inner {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body data-theme="sanctuary">
+  <header class="waqf-bar">
+    <div class="waqf-inner">
+      <div class="waqf-dedication">صدقة جارية على روح والدي أ/ محمود علي عبد المولى</div>
+      <div class="waqf-side-eng">م/ حسن</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="top-head">
+        <div>
+          <h1>مواظبة</h1>
+          <div class="sub-caption" id="dayCompletionSummary">إنجاز اليوم المختار: 0 من 5 صلوات</div>
+        </div>
+
+        <div class="actions-group">
+          <select id="locationSelect" aria-label="اختر المحافظة والمركز"></select>
+          <button type="button" id="periodBtn">وضع الإعفاء: متوقف</button>
+          <button type="button" class="primary" id="copyLinkBtn">نسخ الرابط</button>
+        </div>
+      </div>
+
+      <div class="themes-bar">
+        <span>راحة العين والخلفيات:</span>
+        <button type="button" class="theme-pill selected" data-theme-val="sanctuary">محراب الصلاح</button>
+        <button type="button" class="theme-pill" data-theme-val="eyecomfort">راحة العين الدافئة</button>
+        <button type="button" class="theme-pill" data-theme-val="qiyam">سكون الليل</button>
+        <button type="button" class="theme-pill" data-theme-val="dome">نور القباب</button>
+      </div>
+
+      <div class="next-panel">
+        <div>
+          <div class="next-label">الصلاة القادمة</div>
+          <div class="next-name" id="nextPrayerName">جاري الحساب...</div>
+        </div>
+        <div class="clock-box" id="countdownClock">--:--:--</div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num" id="streakVal">0</div>
+          <div class="stat-title">أيام المواظبة المتتالية</div>
+        </div>
+        <div class="stat-card gold">
+          <div class="stat-num" id="stageVal">Sabr</div>
+          <div class="stat-title" id="stageSub">المرحلة الحالية</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="totalDoneVal">0</div>
+          <div class="stat-title">إجمالي الصلوات المسجلة</div>
+        </div>
+        <div class="stat-card gold">
+          <div class="stat-num" id="qazaVal">0</div>
+          <div class="stat-title">فائت / قضاء</div>
+        </div>
+      </div>
+
+      <div class="progress-box">
+        <div class="progress-head">
+          <span id="nextMilestoneLabel">الهدف القادم: Tawakkul (7 أيام)</span>
+          <span id="milestonePct">0%</span>
+        </div>
+        <div class="track">
+          <div class="fill" id="milestoneFill"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="nav-tabs">
+        <div class="tab-buttons">
+          <button type="button" class="tab-btn active-tab" data-tab="prayers">الصلوات الخمس</button>
+          <button type="button" class="tab-btn" data-tab="adjust">تعديل المواقيت</button>
+          <button type="button" class="tab-btn" data-tab="adhkar">أذكار بعد الصلاة</button>
+          <button type="button" class="tab-btn" data-tab="tasbih">السبحة</button>
+        </div>
+
+        <button type="button" class="primary" id="completeAllDayBtn">إتمام صلوات اليوم المختار ✓</button>
+      </div>
+
+      <div id="panel-prayers">
+        <div class="days-strip" id="daysStrip"></div>
+        <div class="prayers-list" id="prayersList"></div>
+      </div>
+
+      <div id="panel-adjust" style="display:none;">
+        <p class="muted-note">
+          اضبط فرق الدقائق لكل صلاة (مثلاً <strong>+2</strong> لتأخير دقيقتين أو <strong>-2</strong> لتقديم دقيقتين) حسب جدول منطقتك أو المسجد، ويتم الحفظ فوراً.
+        </p>
+        <div class="adjust-grid" id="adjustGrid"></div>
+        <div class="btn-row">
+          <button type="button" id="resetOffsetsBtn">إعادة التعديلات إلى الصفر</button>
+        </div>
+      </div>
+
+      <div id="panel-adhkar" style="display:none;">
+        <div class="adhkar-grid" id="adhkarGrid"></div>
+      </div>
+
+      <div id="panel-tasbih" style="display:none;">
+        <div class="tasbih-panel">
+          <select id="tasbihSelect" aria-label="اختر الذكر">
+            <option value="سبحان الله وبحمده">سبحان الله وبحمده</option>
+            <option value="أستغفر الله العظيم وأتوب إليه">أستغفر الله العظيم وأتوب إليه</option>
+            <option value="لا إله إلا الله وحده لا شريك له">لا إله إلا الله وحده لا شريك له</option>
+            <option value="اللهم صلِّ وسلم على نبينا محمد">اللهم صلِّ وسلم على نبينا محمد</option>
+          </select>
+          <div class="tasbih-num" id="tasbihNum">0</div>
+          <button type="button" class="tasbih-main-btn" id="tasbihTap">اضغط للتسبيح</button>
+          <div class="btn-row" style="justify-content:center;">
+            <button type="button" id="tasbihReset">تصفير العدّاد</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-grid">
+      <div class="dua-card">
+        <div class="dua-body" id="fatherDua">
+          اللهم اغفر لوالدي الأستاذ محمود علي عبد المولى وارحمه، وعافه واعفُ عنه، وأكرم نزله، ووسّع مدخله، واجعل قبره روضة من رياض الجنة، واجعل هذا العمل صدقة جارية متقبلة له.
+        </div>
+        <div class="btn-row">
+          <button type="button" class="primary" id="copyDuaBtn">نسخ الدعاء</button>
+          <button type="button" id="shareDuaBtn">مشاركة الدعاء والرابط</button>
+          <button type="button" id="qazaPlus">+ فائت</button>
+          <button type="button" id="qazaMinus">- قضاء</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <strong>حفظ البيانات والنسخ الاحتياطي</strong>
+        <p class="muted-note">
+          يُحفظ سجلك ومكانك وتعديلات المواقيت تلقائياً على جهازك دون الحاجة لحساب، ويمكنك تصدير نسخة احتياطية أو استعادتها في أي وقت.
+        </p>
+        <div class="btn-row">
+          <button type="button" id="exportBackup">تصدير نسخة</button>
+          <button type="button" id="importBackup">استعادة نسخة</button>
+          <input type="file" id="importFile" accept="application/json" style="display:none;" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const STORAGE_KEY = "muwathabah_mahmoud_waqf_egypt_v6";
+    const SESSION_BACKUP_KEY = "MUWATHABAH_SESSION_V6:";
+
+    const PRAYERS = [
+      { id: "Fajr", name: "الفجر" },
+      { id: "Dhuhr", name: "الظهر" },
+      { id: "Asr", name: "العصر" },
+      { id: "Maghrib", name: "المغرب" },
+      { id: "Isha", name: "العشاء" }
+    ];
+
+    const EGYPT_GOVERNORATES = [
+      {
+        gov: "الجيزة",
+        places: [
+          { id: "giza_6oct", name: "الجيزة — مركز ومدينة 6 أكتوبر", lat: 29.9603, lng: 30.9396 },
+          { id: "giza_sheikh_zayed", name: "الجيزة — الشيخ زايد", lat: 30.0156, lng: 30.9756 },
+          { id: "giza_city", name: "الجيزة — مدينة الجيزة", lat: 30.0131, lng: 31.2089 },
+          { id: "giza_imbaba", name: "الجيزة — إمبابة", lat: 30.0706, lng: 31.2078 },
+          { id: "giza_kirdasa", name: "الجيزة — كرداسة", lat: 30.0311, lng: 31.1103 },
+          { id: "giza_awsím", name: "الجيزة — أوسيم", lat: 30.1233, lng: 31.1356 },
+          { id: "giza_badrashin", name: "الجيزة — البدرشين", lat: 29.8550, lng: 31.2142 },
+          { id: "giza_ayyat", name: "الجيزة — العياط", lat: 29.6225, lng: 31.2586 },
+          { id: "giza_saf", name: "الجيزة — الصف", lat: 29.5667, lng: 31.2833 },
+          { id: "giza_atfih", name: "الجيزة — أطفيح", lat: 29.4067, lng: 31.2500 },
+          { id: "giza_wahat", name: "الجيزة — الواحات البحرية", lat: 28.3486, lng: 28.8658 }
+        ]
+      },
+      {
+        gov: "القاهرة",
+        places: [
+          { id: "cairo_center", name: "القاهرة — وسط القاهرة", lat: 30.0444, lng: 31.2357 },
+          { id: "cairo_nasr", name: "القاهرة — مدينة نصر", lat: 30.0511, lng: 31.3656 },
+          { id: "cairo_heliopolis", name: "القاهرة — مصر الجديدة", lat: 30.0911, lng: 31.3225 },
+          { id: "cairo_maadi", name: "القاهرة — المعادي", lat: 29.9602, lng: 31.2569 },
+          { id: "cairo_new_cairo", name: "القاهرة — القاهرة الجديدة / التجمع", lat: 30.0074, lng: 31.4913 },
+          { id: "cairo_helwan", name: "القاهرة — حلوان", lat: 29.8419, lng: 31.3342 },
+          { id: "cairo_ain_shams", name: "القاهرة — عين شمس / المطرية", lat: 30.1306, lng: 31.3189 },
+          { id: "cairo_shubra", name: "القاهرة — شبرا", lat: 30.0725, lng: 31.2450 }
+        ]
+      },
+      {
+        gov: "الإسكندرية",
+        places: [
+          { id: "alex_center", name: "الإسكندرية — وسط الإسكندرية", lat: 31.2001, lng: 29.9187 },
+          { id: "alex_montaza", name: "الإسكندرية — المنتزه", lat: 31.2781, lng: 30.0153 },
+          { id: "alex_amreya", name: "الإسكندرية — العامرية", lat: 31.0167, lng: 29.7833 },
+          { id: "alex_borg_elarab", name: "الإسكندرية — برج العرب", lat: 30.9167, lng: 29.5333 }
+        ]
+      },
+      {
+        gov: "الدقهلية",
+        places: [
+          { id: "daq_mansoura", name: "الدقهلية — مركز ومدينة المنصورة", lat: 31.0409, lng: 31.3785 },
+          { id: "daq_talkha", name: "الدقهلية — طلخا", lat: 31.0500, lng: 31.3833 },
+          { id: "daq_mit_ghamr", name: "الدقهلية — ميت غمر", lat: 30.7167, lng: 31.2667 },
+          { id: "daq_sinbellawein", name: "الدقهلية — السنبلاوين", lat: 30.8833, lng: 31.4667 },
+          { id: "daq_belqas", name: "الدقهلية — بلقاس", lat: 31.2167, lng: 31.3500 },
+          { id: "daq_manzala", name: "الدقهلية — المنزلة", lat: 31.1667, lng: 31.9333 },
+          { id: "daq_dikirnis", name: "الدقهلية — دكرنس", lat: 31.0833, lng: 31.6000 },
+          { id: "daq_aga", name: "الدقهلية — أجا", lat: 30.9333, lng: 31.3000 }
+        ]
+      },
+      {
+        gov: "الشرقية",
+        places: [
+          { id: "shr_zagazig", name: "الشرقية — مركز ومدينة الزقازيق", lat: 30.5877, lng: 31.5020 },
+          { id: "shr_10th_ramadan", name: "الشرقية — العاشر من رمضان", lat: 30.2964, lng: 31.7417 },
+          { id: "shr_belbeis", name: "الشرقية — بلبيس", lat: 30.4167, lng: 31.5667 },
+          { id: "shr_abu_hammad", name: "الشرقية — أبو حماد", lat: 30.5333, lng: 31.6833 },
+          { id: "shr_faqous", name: "الشرقية — فاقوس", lat: 30.7333, lng: 31.8000 },
+          { id: "shr_minya_qamh", name: "الشرقية — منيا القمح", lat: 30.5167, lng: 31.3500 },
+          { id: "shr_husseiniya", name: "الشرقية — الحسينية", lat: 30.8667, lng: 31.9167 }
+        ]
+      },
+      {
+        gov: "الغربية",
+        places: [
+          { id: "ghr_tanta", name: "الغربية — مركز ومدينة طنطا", lat: 30.7865, lng: 31.0004 },
+          { id: "ghr_mahalla", name: "الغربية — المحلة الكبرى", lat: 30.9750, lng: 31.1669 },
+          { id: "ghr_kafr_zayat", name: "الغربية — كفر الزيات", lat: 30.8250, lng: 30.8167 },
+          { id: "ghr_zefta", name: "الغربية — زفتى", lat: 30.7167, lng: 31.2333 },
+          { id: "ghr_samanoud", name: "الغربية — سمنود", lat: 30.9667, lng: 31.2333 },
+          { id: "ghr_santa", name: "الغربية — السنطة", lat: 30.7500, lng: 31.1333 },
+          { id: "ghr_basyoun", name: "الغربية — بسيون", lat: 30.9333, lng: 30.8167 },
+          { id: "ghr_qutour", name: "الغربية — قطور", lat: 30.9000, lng: 30.9833 }
+        ]
+      },
+      {
+        gov: "المنوفية",
+        places: [
+          { id: "mnf_shibin", name: "المنوفية — شبين الكوم", lat: 30.5525, lng: 31.0090 },
+          { id: "mnf_sadat", name: "المنوفية — مدينة السادات", lat: 30.3761, lng: 30.5261 },
+          { id: "mnf_ashmoun", name: "المنوفية — أشمون", lat: 30.3000, lng: 30.9833 },
+          { id: "mnf_bagour", name: "المنوفية — الباجور", lat: 30.4333, lng: 31.0333 },
+          { id: "mnf_quesna", name: "المنوفية — قويسنا", lat: 30.5667, lng: 31.1500 },
+          { id: "mnf_tala", name: "المنوفية — تلا", lat: 30.6833, lng: 30.9333 },
+          { id: "mnf_berket_saba", name: "المنوفية — بركة السبع", lat: 30.6333, lng: 31.0833 },
+          { id: "mnf_menouf", name: "المنوفية — منوف", lat: 30.4667, lng: 30.9333 }
+        ]
+      },
+      {
+        gov: "البحيرة",
+        places: [
+          { id: "bhr_damanhour", name: "البحيرة — دمنهور", lat: 31.0341, lng: 30.4682 },
+          { id: "bhr_kafr_dawar", name: "البحيرة — كفر الدوار", lat: 31.1333, lng: 30.1333 },
+          { id: "bhr_rashid", name: "البحيرة — رشيد", lat: 31.4000, lng: 30.4167 },
+          { id: "bhr_edku", name: "البحيرة — إدكو", lat: 31.3000, lng: 30.3000 },
+          { id: "bhr_abu_hummus", name: "البحيرة — أبو حمص", lat: 31.1000, lng: 30.3167 },
+          { id: "bhr_kom_hamada", name: "البحيرة — كوم حمادة", lat: 30.7667, lng: 30.7000 },
+          { id: "bhr_badr", name: "البحيرة — بدر", lat: 30.5833, lng: 30.7167 },
+          { id: "bhr_wadi_natrun", name: "البحيرة — وادي النطرون", lat: 30.4000, lng: 30.3333 },
+          { id: "bhr_itay_baroud", name: "البحيرة — إيتاي البارود", lat: 30.8833, lng: 30.6667 }
+        ]
+      },
+      {
+        gov: "القليوبية",
+        places: [
+          { id: "qly_banha", name: "القليوبية — بنها", lat: 30.4667, lng: 31.1833 },
+          { id: "qly_shubra_kheima", name: "القليوبية — شبرا الخيمة", lat: 30.1286, lng: 31.2422 },
+          { id: "qly_qalyub", name: "القليوبية — قليوب", lat: 30.1833, lng: 31.2000 },
+          { id: "qly_khanka", name: "القليوبية — الخانكة", lat: 30.2167, lng: 31.3667 },
+          { id: "qly_obour", name: "القليوبية — العبور", lat: 30.2281, lng: 31.4986 },
+          { id: "qly_shibin_qanater", name: "القليوبية — شبين القناطر", lat: 30.3167, lng: 31.3167 },
+          { id: "qly_toukh", name: "القليوبية — طوخ", lat: 30.3500, lng: 31.2000 }
+        ]
+      },
+      {
+        gov: "كفر الشيخ",
+        places: [
+          { id: "kfs_city", name: "كفر الشيخ — مدينة كفر الشيخ", lat: 31.1107, lng: 30.9388 },
+          { id: "kfs_desouk", name: "كفر الشيخ — دسوق", lat: 31.1333, lng: 30.6500 },
+          { id: "kfs_fouh", name: "كفر الشيخ — فوه", lat: 31.2000, lng: 30.5500 },
+          { id: "kfs_baltim", name: "كفر الشيخ — البرلس / بلطيم", lat: 31.5500, lng: 31.0833 },
+          { id: "kfs_sidi_salem", name: "كفر الشيخ — سيدي سالم", lat: 31.2500, lng: 30.8000 },
+          { id: "kfs_qallin", name: "كفر الشيخ — قلين", lat: 31.0667, lng: 30.8333 },
+          { id: "kfs_hamoul", name: "كفر الشيخ — الحامول", lat: 31.3000, lng: 31.1333 }
+        ]
+      },
+      {
+        gov: "دمياط",
+        places: [
+          { id: "dmt_city", name: "دمياط — مدينة دمياط", lat: 31.4175, lng: 31.8144 },
+          { id: "dmt_new", name: "دمياط — دمياط الجديدة", lat: 31.4333, lng: 31.6833 },
+          { id: "dmt_faraskour", name: "دمياط — فارسكور", lat: 31.3333, lng: 31.7167 },
+          { id: "dmt_zarqa", name: "دمياط — الزرقا", lat: 31.2833, lng: 31.6333 },
+          { id: "dmt_kafr_saad", name: "دمياط — كفر سعد", lat: 31.3500, lng: 31.6833 }
+        ]
+      },
+      {
+        gov: "بورسعيد",
+        places: [
+          { id: "pts_city", name: "بورسعيد — مدينة بورسعيد", lat: 31.2653, lng: 32.3019 },
+          { id: "pts_port_fuad", name: "بورسعيد — بورفؤاد", lat: 31.2500, lng: 32.3333 }
+        ]
+      },
+      {
+        gov: "الإسماعيلية",
+        places: [
+          { id: "ism_city", name: "الإسماعيلية — مدينة الإسماعيلية", lat: 30.5965, lng: 32.2715 },
+          { id: "ism_fayed", name: "الإسماعيلية — فايد", lat: 30.3333, lng: 32.3000 },
+          { id: "ism_qantara_west", name: "الإسماعيلية — القنطرة غرب", lat: 30.8500, lng: 32.3167 },
+          { id: "ism_tell_kebir", name: "الإسماعيلية — التل الكبير", lat: 30.5500, lng: 31.8000 }
+        ]
+      },
+      {
+        gov: "السويس",
+        places: [
+          { id: "suz_city", name: "السويس — مدينة السويس", lat: 29.9668, lng: 32.5498 }
+        ]
+      },
+      {
+        gov: "الفيوم",
+        places: [
+          { id: "fym_city", name: "الفيوم — مدينة الفيوم", lat: 29.3084, lng: 30.8428 },
+          { id: "fym_tamiya", name: "الفيوم — طامية", lat: 29.4667, lng: 30.9667 },
+          { id: "fym_sinnuris", name: "الفيوم — سنورس", lat: 29.4167, lng: 30.8667 },
+          { id: "fym_ibshway", name: "الفيوم — إبشواي", lat: 29.3667, lng: 30.6833 },
+          { id: "fym_yusuf_siddiq", name: "الفيوم — يوسف الصديق", lat: 29.2667, lng: 30.5333 },
+          { id: "fym_itsa", name: "الفيوم — إطسا", lat: 29.2333, lng: 30.7833 }
+        ]
+      },
+      {
+        gov: "بني سويف",
+        places: [
+          { id: "bns_city", name: "بني سويف — مدينة بني سويف", lat: 29.0661, lng: 31.0994 },
+          { id: "bns_wasta", name: "بني سويف — الواسطى", lat: 29.3333, lng: 31.2000 },
+          { id: "bns_nasser", name: "بني سويف — ناصر / بوش", lat: 29.1833, lng: 31.1500 },
+          { id: "bns_ehnasia", name: "بني سويف — إهناسيا", lat: 28.9500, lng: 30.9333 },
+          { id: "bns_biba", name: "بني سويف — ببا", lat: 28.9167, lng: 31.0167 },
+          { id: "bns_sumusta", name: "بني سويف — سمسطا", lat: 28.8500, lng: 30.8500 },
+          { id: "bns_fashn", name: "بني سويف — الفشن", lat: 28.8167, lng: 30.9000 }
+        ]
+      },
+      {
+        gov: "المنيا",
+        places: [
+          { id: "mny_city", name: "المنيا — مدينة المنيا", lat: 28.0871, lng: 30.7618 },
+          { id: "mny_new", name: "المنيا — المنيا الجديدة", lat: 28.0500, lng: 30.8000 },
+          { id: "mny_maghagha", name: "المنيا — مغاغة", lat: 28.6500, lng: 30.8500 },
+          { id: "mny_bani_mazar", name: "المنيا — بني مزار", lat: 28.5000, lng: 30.8000 },
+          { id: "mny_matay", name: "المنيا — مطاي", lat: 28.4167, lng: 30.7833 },
+          { id: "mny_samalut", name: "المنيا — سمالوط", lat: 28.3000, lng: 30.7000 },
+          { id: "mny_abu_qurqas", name: "المنيا — أبو قرقاص", lat: 27.9333, lng: 30.8333 },
+          { id: "mny_mallawi", name: "المنيا — ملوي", lat: 27.7333, lng: 30.8333 },
+          { id: "mny_deir_mawas", name: "المنيا — دير مواس", lat: 27.6333, lng: 30.8500 }
+        ]
+      },
+      {
+        gov: "أسيوط",
+        places: [
+          { id: "ast_city", name: "أسيوط — مدينة أسيوط", lat: 27.1783, lng: 31.1859 },
+          { id: "ast_dayrut", name: "أسيوط — ديروط", lat: 27.5500, lng: 30.8000 },
+          { id: "ast_qusiya", name: "أسيوط — القوصية", lat: 27.4333, lng: 30.8167 },
+          { id: "ast_abnub", name: "أسيوط — أبنوب", lat: 27.2667, lng: 31.2667 },
+          { id: "ast_manfalut", name: "أسيوط — منفلوط", lat: 27.3167, lng: 30.9667 },
+          { id: "ast_abu_tig", name: "أسيوط — أبو تيج", lat: 27.0500, lng: 31.3167 },
+          { id: "ast_sidfa", name: "أسيوط — صدفا", lat: 26.9500, lng: 31.3667 },
+          { id: "ast_ghanayem", name: "أسيوط — الغنايم", lat: 26.9000, lng: 31.3667 },
+          { id: "ast_sahil_selim", name: "أسيوط — ساحل سليم", lat: 27.0167, lng: 31.3667 },
+          { id: "ast_badari", name: "أسيوط — البداري", lat: 27.0000, lng: 31.4167 }
+        ]
+      },
+      {
+        gov: "سوهاج",
+        places: [
+          { id: "shg_balyana", name: "سوهاج — البلينا", lat: 26.2333, lng: 32.0000 },
+          { id: "shg_city", name: "سوهاج — مدينة سوهاج", lat: 26.5569, lng: 31.6948 },
+          { id: "shg_akhmim", name: "سوهاج — أخميم", lat: 26.5667, lng: 31.7500 },
+          { id: "shg_girga", name: "سوهاج — جرجا", lat: 26.3333, lng: 31.8833 },
+          { id: "shg_tahta", name: "سوهاج — طهطا", lat: 26.7667, lng: 31.5000 },
+          { id: "shg_tema", name: "سوهاج — طما", lat: 26.9000, lng: 31.4333 },
+          { id: "shg_maragha", name: "سوهاج — المراغة", lat: 26.7000, lng: 31.6000 },
+          { id: "shg_dar_salam", name: "سوهاج — دار السلام", lat: 26.2833, lng: 31.9667 },
+          { id: "shg_juhayna", name: "سوهاج — جهينة", lat: 26.6667, lng: 31.5000 },
+          { id: "shg_saqulta", name: "سوهاج — ساقلتة", lat: 26.6333, lng: 31.8333 }
+        ]
+      },
+      {
+        gov: "قنا",
+        places: [
+          { id: "qna_city", name: "قنا — مدينة قنا", lat: 26.1551, lng: 32.7160 },
+          { id: "qna_nag_hammadi", name: "قنا — نجع حمادي", lat: 26.0500, lng: 32.2333 },
+          { id: "qna_qus", name: "قنا — قوص", lat: 25.9167, lng: 32.7667 },
+          { id: "qna_naqada", name: "قنا — نقادة", lat: 25.9000, lng: 32.7167 },
+          { id: "qna_deshna", name: "قنا — دشنا", lat: 26.1167, lng: 32.4833 },
+          { id: "qna_farshout", name: "قنا — فرشوط", lat: 26.0500, lng: 32.1667 },
+          { id: "qna_waqf", name: "قنا — الوقف", lat: 26.0333, lng: 32.3333 }
+        ]
+      },
+      {
+        gov: "الأقصر",
+        places: [
+          { id: "lxr_city", name: "الأقصر — مدينة الأقصر", lat: 25.6872, lng: 32.6396 },
+          { id: "lxr_esna", name: "الأقصر — إسنا", lat: 25.2936, lng: 32.5542 },
+          { id: "lxr_armant", name: "الأقصر — أرمنت", lat: 25.6167, lng: 32.5333 },
+          { id: "lxr_qurna", name: "الأقصر — القرنة", lat: 25.7167, lng: 32.6000 }
+        ]
+      },
+      {
+        gov: "أسوان",
+        places: [
+          { id: "asw_city", name: "أسوان — مدينة أسوان", lat: 24.0889, lng: 32.8998 },
+          { id: "asw_edfu", name: "أسوان — إدفو", lat: 24.9781, lng: 32.8789 },
+          { id: "asw_kom_ombo", name: "أسوان — كوم أمبو", lat: 24.4667, lng: 32.9333 },
+          { id: "asw_nasr_nuba", name: "أسوان — نصر النوبة", lat: 23.9667, lng: 32.8667 }
+        ]
+      },
+      {
+        gov: "البحر الأحمر",
+        places: [
+          { id: "rds_hurghada", name: "البحر الأحمر — الغردقة", lat: 27.2579, lng: 33.8116 },
+          { id: "rds_safaga", name: "البحر الأحمر — سفاجا", lat: 26.7333, lng: 33.9333 },
+          { id: "rds_quseir", name: "البحر الأحمر — القصير", lat: 26.1000, lng: 34.2667 },
+          { id: "rds_marsa_alam", name: "البحر الأحمر — مرسى علم", lat: 25.0667, lng: 34.8833 },
+          { id: "rds_ras_gharib", name: "البحر الأحمر — رأس غارب", lat: 28.3500, lng: 33.0833 }
+        ]
+      },
+      {
+        gov: "الوادي الجديد",
+        places: [
+          { id: "nvl_kharga", name: "الوادي الجديد — الخارجة", lat: 25.4474, lng: 30.5463 },
+          { id: "nvl_dakhla", name: "الوادي الجديد — الداخلة / موط", lat: 25.4900, lng: 28.9800 },
+          { id: "nvl_farafra", name: "الوادي الجديد — الفرافرة", lat: 27.0500, lng: 27.9667 },
+          { id: "nvl_baris", name: "الوادي الجديد — باريس", lat: 24.6667, lng: 30.5833 }
+        ]
+      },
+      {
+        gov: "مطروح",
+        places: [
+          { id: "mtr_city", name: "مطروح — مرسى مطروح", lat: 31.3543, lng: 27.2373 },
+          { id: "mtr_siwa", name: "مطروح — سيوة", lat: 29.2032, lng: 25.5195 },
+          { id: "mtr_hammam", name: "مطروح — الحمام", lat: 30.8333, lng: 29.4000 },
+          { id: "mtr_dabaa", name: "مطروح — الضبعة", lat: 31.0333, lng: 28.4333 },
+          { id: "mtr_sallum", name: "مطروح — السلوم", lat: 31.5500, lng: 25.1500 }
+        ]
+      },
+      {
+        gov: "شمال سيناء",
+        places: [
+          { id: "nsn_arish", name: "شمال سيناء — العريش", lat: 31.1313, lng: 33.7984 },
+          { id: "nsn_sheikh_zuweid", name: "شمال سيناء — الشيخ زويد", lat: 31.2167, lng: 34.1000 },
+          { id: "nsn_rafah", name: "شمال سيناء — رفح", lat: 31.2833, lng: 34.2333 },
+          { id: "nsn_bir_abd", name: "شمال سيناء — بئر العبد", lat: 31.0167, lng: 33.0333 }
+        ]
+      },
+      {
+        gov: "جنوب سيناء",
+        places: [
+          { id: "ssn_sharm", name: "جنوب سيناء — شرم الشيخ", lat: 27.9158, lng: 34.3300 },
+          { id: "ssn_tor", name: "جنوب سيناء — طور سيناء", lat: 28.2417, lng: 33.6222 },
+          { id: "ssn_dahab", name: "جنوب سيناء — دهب", lat: 28.5000, lng: 34.5167 },
+          { id: "ssn_nuweiba", name: "جنوب سيناء — نويبع", lat: 29.0333, lng: 34.6667 },
+          { id: "ssn_st_catherine", name: "جنوب سيناء — سانت كاترين", lat: 28.5558, lng: 33.9756 }
+        ]
+      }
+    ];
+
+    const PLACE_LOOKUP = {};
+    for (const group of EGYPT_GOVERNORATES) {
+      for (const p of group.places) {
+        PLACE_LOOKUP[p.id] = { ...p, tz: 2 };
+      }
+    }
+
+    const MILESTONES = [
+      { days: 0,  key: "Sabr",      label: "Sabr — الصبر" },
+      { days: 7,  key: "Tawakkul",  label: "Tawakkul — التوكل" },
+      { days: 21, key: "Istiqamah", label: "Istiqamah — الاستقامة" },
+      { days: 40, key: "Arba'een",  label: "Arba'een — الأربعون" },
+      { days: 90, key: "Ihsan",     label: "Ihsan — الإحسان" }
+    ];
+
+    const ADHKAR_ITEMS = [
+      { id: "istighfar", text: "أَسْتَغْفِرُ اللَّهَ (ثلاثاً) اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.", ref: "رواه مسلم", target: 1 },
+      { id: "tahlil", text: "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.", ref: "متفق عليه", target: 1 },
+      { id: "kursi", text: "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ... (آية الكرسي)", ref: "رواه النسائي وصححه الألباني", target: 1 },
+      { id: "muawwidhat", text: "قراءة (قُلْ هُوَ اللَّهُ أَحَدٌ) و(قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ) و(قُلْ أَعُوذُ بِرَبِّ النَّاسِ) مرة بعد كل صلاة، وثلاثاً بعد الفجر والمغرب.", ref: "رواه أبو داود والنسائي", target: 1 },
+      { id: "tasbih", text: "سُبْحَانَ اللَّهِ (33) — الْحَمْدُ لِلَّهِ (33) — اللَّهُ أَكْبَرُ (33)", ref: "رواه مسلم", target: 33 }
+    ];
+
+    const defaultOffsets = {
+      Fajr: 0,
+      Dhuhr: 0,
+      Asr: 0,
+      Maghrib: 0,
+      Isha: 0
+    };
+
+    const defaultState = {
+      locationId: "shg_balyana",
+      theme: "sanctuary",
+      periodMode: false,
+      qaza: 0,
+      tasbihCount: 0,
+      prayerOffsets: { ...defaultOffsets },
+      days: {},
+      adhkar: {}
+    };
+
+    function sanitizeOffsets(raw) {
+      const clean = { ...defaultOffsets };
+      if (!raw || typeof raw !== "object") return clean;
+      for (const p of PRAYERS) {
+        const val = Number(raw[p.id]);
+        clean[p.id] = Number.isFinite(val) ? Math.max(-120, Math.min(120, Math.round(val))) : 0;
+      }
+      return clean;
+    }
+
+    function sanitizeState(input) {
+      if (!input || typeof input !== "object") return structuredClone(defaultState);
+      return {
+        locationId: PLACE_LOOKUP[input.locationId] ? input.locationId : "shg_balyana",
+        theme: ["sanctuary", "eyecomfort", "qiyam", "dome"].includes(input.theme) ? input.theme : "sanctuary",
+        periodMode: Boolean(input.periodMode),
+        qaza: Math.max(0, Number.isFinite(Number(input.qaza)) ? Math.floor(Number(input.qaza)) : 0),
+        tasbihCount: Math.max(0, Number.isFinite(Number(input.tasbihCount)) ? Math.floor(Number(input.tasbihCount)) : 0),
+        prayerOffsets: sanitizeOffsets(input.prayerOffsets),
+        days: input.days && typeof input.days === "object" ? input.days : {},
+        adhkar: input.adhkar && typeof input.adhkar === "object" ? input.adhkar : {}
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return sanitizeState(JSON.parse(raw));
+      } catch {}
+      try {
+        if (typeof window.name === "string" && window.name.startsWith(SESSION_BACKUP_KEY)) {
+          return sanitizeState(JSON.parse(window.name.slice(SESSION_BACKUP_KEY.length)));
+        }
+      } catch {}
+      return structuredClone(defaultState);
+    }
+
+    let state = loadState();
+    let selectedDate = formatDateKey(new Date());
+    let currentTab = "prayers";
+
+    function populateLocationSelect() {
+      const sel = document.getElementById("locationSelect");
+      sel.innerHTML = "";
+      for (const group of EGYPT_GOVERNORATES) {
+        const optGroup = document.createElement("optgroup");
+        optGroup.label = `محافظة ${group.gov}`;
+        for (const place of group.places) {
+          const opt = document.createElement("option");
+          opt.value = place.id;
+          opt.textContent = place.name;
+          optGroup.appendChild(opt);
+        }
+        sel.appendChild(optGroup);
+      }
+      sel.value = state.locationId;
+    }
+
+    function saveState() {
+      const clean = sanitizeState(state);
+      const str = JSON.stringify(clean);
+      try {
+        localStorage.setItem(STORAGE_KEY, str);
+      } catch {}
+      try {
+        window.name = SESSION_BACKUP_KEY + str;
+      } catch {}
+    }
+
+    function formatDateKey(d) {
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+
+    function getLast7Days() {
+      const res = [];
+      for (let i = 6; i >= 0; i--) {
+        const d = new Date();
+        d.setDate(d.getDate() - i);
+        res.push({
+          key: formatDateKey(d),
+          label: i === 0 ? "اليوم" : i === 1 ? "أمس" : d.toLocaleDateString("ar-EG", { weekday: "short", day: "numeric" })
+        });
+      }
+      return res;
+    }
+
+    function calcPrayerTimes(dateObj, locId) {
+      const loc = PLACE_LOOKUP[locId] || PLACE_LOOKUP.shg_balyana;
+      const start = new Date(dateObj.getFullYear(), 0, 0);
+      const doy = Math.floor((dateObj - start) / 86400000);
+      const rad = Math.PI / 180;
+      const deg = 180 / Math.PI;
+
+      const g = ((2 * Math.PI) / 365) * (doy - 81);
+      const eq = 9.87 * Math.sin(2 * g) - 7.53 * Math.cos(g) - 1.5 * Math.sin(g);
+      const decl = 23.44 * rad * Math.sin(((2 * Math.PI) / 365) * (doy - 81));
+      const lat = loc.lat * rad;
+
+      const noon = 12 + loc.tz - loc.lng / 15 - eq / 60;
+      const ha = (angle) => {
+        const cosH = (Math.cos(angle * rad) - Math.sin(lat) * Math.sin(decl)) / (Math.cos(lat) * Math.cos(decl));
+        return Math.acos(Math.max(-1, Math.min(1, cosH))) * deg / 15;
+      };
+
+      // معايرة متوافقة مع توقيت البلينا ومقاييس الهيئة المصرية العامة للمساحة
+      const sunset = noon + ha(90.833);
+      const fajr = noon - ha(109.5) - 0.03;
+      const isha = noon + ha(107.2) - 0.03;
+      const shadowAngle = deg * Math.atan(1 / (1 + Math.tan(Math.abs(lat - decl))));
+      const asr = noon + ha(90 - shadowAngle * 0.72) - 0.02;
+
+      const offsets = sanitizeOffsets(state.prayerOffsets);
+      const withOffset = (hVal, prayerId) => hVal + (offsets[prayerId] || 0) / 60;
+
+      return {
+        Fajr: withOffset(fajr, "Fajr"),
+        Dhuhr: withOffset(noon + 0.02, "Dhuhr"),
+        Asr: withOffset(asr, "Asr"),
+        Maghrib: withOffset(sunset + 0.02, "Maghrib"),
+        Isha: withOffset(isha, "Isha")
+      };
+    }
+
+    function to12Hour(hFloat) {
+      let mins = Math.round(hFloat * 60) % 1440;
+      if (mins < 0) mins += 1440;
+      const h24 = Math.floor(mins / 60);
+      const m = String(mins % 60).padStart(2, "0");
+      const period = h24 >= 12 ? "م" : "ص";
+      let h12 = h24 % 12;
+      if (h12 === 0) h12 = 12;
+      return `${h12}:${m} ${period}`;
+    }
+
+    function updateCountdown() {
+      const now = new Date();
+      const nowH = now.getHours() + now.getMinutes() / 60 + now.getSeconds() / 3600;
+      const todayTimes = calcPrayerTimes(now, state.locationId);
+
+      let label = null;
+      let targetH = null;
+
+      for (const p of PRAYERS) {
+        if (todayTimes[p.id] > nowH) {
+          label = p.name;
+          targetH = todayTimes[p.id];
+          break;
+        }
+      }
+
+      let secDiff;
+      if (label) {
+        secDiff = Math.max(0, Math.round((targetH - nowH) * 3600));
+      } else {
+        const tom = new Date(now);
+        tom.setDate(tom.getDate() + 1);
+        const tomTimes = calcPrayerTimes(tom, state.locationId);
+        label = "الفجر (غداً)";
+        targetH = tomTimes.Fajr;
+        secDiff = Math.max(0, Math.round((24 - nowH + tomTimes.Fajr) * 3600));
+      }
+
+      const h = String(Math.floor(secDiff / 3600)).padStart(2, "0");
+      const m = String(Math.floor((secDiff % 3600) / 60)).padStart(2, "0");
+      const s = String(secDiff % 60).padStart(2, "0");
+
+      document.getElementById("nextPrayerName").textContent = `${label} — ${to12Hour(targetH)}`;
+      document.getElementById("countdownClock").textContent = `${h}:${m}:${s}`;
+    }
+
+    function isDayComplete(dayObj) {
+      return Boolean(dayObj) && PRAYERS.every((p) => Boolean(dayObj[p.id]));
+    }
+
+    function countDayDone(dayObj) {
+      if (!dayObj) return 0;
+      return PRAYERS.reduce((acc, p) => acc + (dayObj[p.id] ? 1 : 0), 0);
+    }
+
+    function computeStreak() {
+      let streak = 0;
+      for (let i = 0; i < 365; i++) {
+        const d = new Date();
+        d.setDate(d.getDate() - i);
+        const k = formatDateKey(d);
+        if (isDayComplete(state.days[k])) {
+          streak++;
+        } else if (i === 0 || state.periodMode) {
+          continue;
+        } else {
+          break;
+        }
+      }
+      return streak;
+    }
+
+    function countAllPrayers() {
+      let total = 0;
+      for (const rec of Object.values(state.days || {})) {
+        total += countDayDone(rec);
+      }
+      return total;
+    }
+
+    function renderMilestones(streak) {
+      let cur = MILESTONES[0];
+      let nxt = MILESTONES[MILESTONES.length - 1];
+      for (let i = 0; i < MILESTONES.length; i++) {
+        if (streak >= MILESTONES[i].days) {
+          cur = MILESTONES[i];
+          nxt = MILESTONES[i + 1] || null;
+        }
+      }
+      document.getElementById("stageVal").textContent = cur.key;
+      document.getElementById("stageSub").textContent = cur.label;
+
+      if (!nxt) {
+        document.getElementById("nextMilestoneLabel").textContent = "أعلى مرحلة: Ihsan";
+        document.getElementById("milestonePct").textContent = "100%";
+        document.getElementById("milestoneFill").style.width = "100%";
+      } else {
+        const pct = Math.min(100, Math.max(0, Math.round(((streak - cur.days) / (nxt.days - cur.days)) * 100)));
+        document.getElementById("nextMilestoneLabel").textContent = `الهدف القادم: ${nxt.label} (${nxt.days} يوم)`;
+        document.getElementById("milestonePct").textContent = `${pct}%`;
+        document.getElementById("milestoneFill").style.width = `${pct}%`;
+      }
+    }
+
+    function renderAdjustPanel() {
+      const grid = document.getElementById("adjustGrid");
+      grid.innerHTML = "";
+      const [yy, mm, dd] = selectedDate.split("-").map(Number);
+      const times = calcPrayerTimes(new Date(yy, mm - 1, dd), state.locationId);
+      const offsets = sanitizeOffsets(state.prayerOffsets);
+
+      for (const p of PRAYERS) {
+        const currentOffset = offsets[p.id];
+        const signLabel = currentOffset > 0 ? `+${currentOffset} د` : `${currentOffset} د`;
+        const row = document.createElement("div");
+        row.className = "adjust-row";
+        row.innerHTML = `
+          <div>
+            <div style="font-weight:700;">${p.name}</div>
+            <div class="muted-note" style="margin-top:0;">الموعد الحالي: <strong>${to12Hour(times[p.id])}</strong> (التعديل: ${signLabel})</div>
+          </div>
+          <div class="adjust-controls">
+            <button type="button" class="mini-btn" data-step="-1" data-id="${p.id}">-1 د</button>
+            <input type="number" min="-120" max="120" value="${currentOffset}" aria-label="تعديل دقائق ${p.name}" data-input-id="${p.id}" />
+            <button type="button" class="mini-btn" data-step="1" data-id="${p.id}">+1 د</button>
+          </div>
+        `;
+        grid.appendChild(row);
+      }
+
+      grid.querySelectorAll(".mini-btn").forEach((btn) => {
+        btn.onclick = () => {
+          const id = btn.getAttribute("data-id");
+          const step = Number(btn.getAttribute("data-step"));
+          const nextVal = Math.max(-120, Math.min(120, (state.prayerOffsets[id] || 0) + step));
+          state.prayerOffsets[id] = nextVal;
+          saveState();
+          render();
+        };
+      });
+
+      grid.querySelectorAll('input[type="number"]').forEach((inp) => {
+        inp.onchange = () => {
+          const id = inp.getAttribute("data-input-id");
+          const parsed = Number(inp.value);
+          state.prayerOffsets[id] = Number.isFinite(parsed) ? Math.max(-120, Math.min(120, Math.round(parsed))) : 0;
+          saveState();
+          render();
+        };
+      });
+    }
+
+    function renderAdhkar() {
+      const container = document.getElementById("adhkarGrid");
+      container.innerHTML = "";
+      const todayKey = formatDateKey(new Date());
+      const todayMap = state.adhkar[todayKey] || {};
+
+      for (const item of ADHKAR_ITEMS) {
+        const count = todayMap[item.id] || 0;
+        const done = count >= item.target;
+        const el = document.createElement("div");
+        el.className = "dhikr-card";
+        el.innerHTML = `
+          <div class="dhikr-ar">${item.text}</div>
+          <div class="dhikr-meta">${item.ref} — المرات اليوم: ${count} / ${item.target}</div>
+          <div class="dhikr-foot">
+            <button type="button" class="${done ? "active" : "primary"}">${done ? "تم الذكر ✓" : "تسجيل ذكر"}</button>
+            <button type="button">تصفير</button>
+          </div>
+        `;
+        const [addBtn, clrBtn] = el.querySelectorAll("button");
+        addBtn.onclick = () => {
+          const k = formatDateKey(new Date());
+          if (!state.adhkar[k]) state.adhkar[k] = {};
+          state.adhkar[k][item.id] = (state.adhkar[k][item.id] || 0) + 1;
+          saveState();
+          renderAdhkar();
+        };
+        clrBtn.onclick = () => {
+          const k = formatDateKey(new Date());
+          if (!state.adhkar[k]) state.adhkar[k] = {};
+          state.adhkar[k][item.id] = 0;
+          saveState();
+          renderAdhkar();
+        };
+        container.appendChild(el);
+      }
+    }
+
+    function render() {
+      document.body.setAttribute("data-theme", state.theme);
+      document.querySelectorAll(".theme-pill").forEach((pill) => {
+        pill.classList.toggle("selected", pill.getAttribute("data-theme-val") === state.theme);
+      });
+
+      document.getElementById("locationSelect").value = state.locationId;
+      document.getElementById("qazaVal").textContent = state.qaza;
+      document.getElementById("totalDoneVal").textContent = countAllPrayers();
+      document.getElementById("tasbihNum").textContent = state.tasbihCount;
+
+      const pBtn = document.getElementById("periodBtn");
+      pBtn.textContent = state.periodMode ? "وضع الإعفاء: مفعل" : "وضع الإعفاء: متوقف";
+      pBtn.classList.toggle("active", state.periodMode);
+
+      const streak = computeStreak();
+      document.getElementById("streakVal").textContent = streak;
+      renderMilestones(streak);
+      updateCountdown();
+
+      document.querySelectorAll(".tab-btn").forEach((b) => {
+        b.classList.toggle("active-tab", b.getAttribute("data-tab") === currentTab);
+      });
+      document.getElementById("panel-prayers").style.display = currentTab === "prayers" ? "block" : "none";
+      document.getElementById("panel-adjust").style.display = currentTab === "adjust" ? "block" : "none";
+      document.getElementById("panel-adhkar").style.display = currentTab === "adhkar" ? "block" : "none";
+      document.getElementById("panel-tasbih").style.display = currentTab === "tasbih" ? "block" : "none";
+
+      const daysStrip = document.getElementById("daysStrip");
+      daysStrip.innerHTML = "";
+      for (const d of getLast7Days()) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = `day-btn ${d.key === selectedDate ? "selected" : ""}`;
+        const nDone = countDayDone(state.days[d.key]);
+        b.textContent = `${d.label} (${nDone}/5)`;
+        b.onclick = () => {
+          selectedDate = d.key;
+          render();
+        };
+        daysStrip.appendChild(b);
+      }
+
+      const currentRec = state.days[selectedDate] || {};
+      const doneCount = countDayDone(currentRec);
+      const locName = (PLACE_LOOKUP[state.locationId] || PLACE_LOOKUP.shg_balyana).name;
+      document.getElementById("dayCompletionSummary").textContent =
+        `إنجاز اليوم المختار: ${doneCount} من 5 صلوات — ${locName}`;
+
+      const list = document.getElementById("prayersList");
+      list.innerHTML = "";
+      const [yy, mm, dd] = selectedDate.split("-").map(Number);
+      const times = calcPrayerTimes(new Date(yy, mm - 1, dd), state.locationId);
+
+      for (const p of PRAYERS) {
+        const checked = Boolean(currentRec[p.id]);
+        const row = document.createElement("div");
+        row.className = `prayer-item ${checked ? "done" : ""}`;
+        row.innerHTML = `
+          <div class="prayer-left">
+            <div class="check-circle">${checked ? "✓" : ""}</div>
+            <div>
+              <div style="font-weight:700; font-size:1.03rem;">${p.name}</div>
+              <div class="muted-note" style="margin-top:0;">الميعاد التقديري: ${to12Hour(times[p.id])}</div>
+            </div>
+          </div>
+          <span style="font-size:0.84rem; font-weight:700; color:${checked ? "var(--accent-bright)" : "var(--muted)"}">
+            ${checked ? "تمت الصلاة" : "تسجيل"}
+          </span>
+        `;
+        row.onclick = () => {
+          if (!state.days[selectedDate]) state.days[selectedDate] = {};
+          state.days[selectedDate][p.id] = !checked;
+          saveState();
+          render();
+        };
+        list.appendChild(row);
+      }
+
+      renderAdjustPanel();
+      renderAdhkar();
+    }
+
+    document.getElementById("resetOffsetsBtn").addEventListener("click", () => {
+      state.prayerOffsets = { ...defaultOffsets };
+      saveState();
+      render();
+    });
+
+    document.querySelectorAll(".theme-pill").forEach((pill) => {
+      pill.addEventListener("click", () => {
+        state.theme = pill.getAttribute("data-theme-val");
+        saveState();
+        render();
+      });
+    });
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentTab = btn.getAttribute("data-tab");
+        render();
+      });
+    });
+
+    document.getElementById("completeAllDayBtn").addEventListener("click", () => {
+      if (!state.days[selectedDate]) state.days[selectedDate] = {};
+      for (const p of PRAYERS) {
+        state.days[selectedDate][p.id] = true;
+      }
+      saveState();
+      render();
+    });
+
+    document.getElementById("locationSelect").addEventListener("change", (e) => {
+      state.locationId = e.target.value;
+      saveState();
+      render();
+    });
+
+    document.getElementById("periodBtn").addEventListener("click", () => {
+      state.periodMode = !state.periodMode;
+      saveState();
+      render();
+    });
+
+    document.getElementById("copyLinkBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        const btn = document.getElementById("copyLinkBtn");
+        const prev = btn.textContent;
+        btn.textContent = "تم النسخ ✓";
+        setTimeout(() => (btn.textContent = prev), 1500);
+      } catch {}
+    });
+
+    document.getElementById("copyDuaBtn").addEventListener("click", async () => {
+      const txt = document.getElementById("fatherDua").textContent.trim();
+      try {
+        await navigator.clipboard.writeText(txt);
+        const btn = document.getElementById("copyDuaBtn");
+        const prev = btn.textContent;
+        btn.textContent = "تم نسخ الدعاء ✓";
+        setTimeout(() => (btn.textContent = prev), 1500);
+      } catch {}
+    });
+
+    document.getElementById("shareDuaBtn").addEventListener("click", async () => {
+      const dua = document.getElementById("fatherDua").textContent.trim();
+      const shareText = `${dua}\n\nرابط صفحة مواظبة:\n${window.location.href}`;
+      const btn = document.getElementById("shareDuaBtn");
+      const prev = btn.textContent;
+
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: "مواظبة — صدقة جارية عن أ/ محمود علي عبد المولى",
+            text: dua,
+            url: window.location.href
+          });
+          return;
+        } catch {}
+      }
+
+      try {
+        await navigator.clipboard.writeText(shareText);
+        btn.textContent = "تم نسخ الدعاء والرابط ✓";
+        setTimeout(() => (btn.textContent = prev), 1600);
+      } catch {}
+    });
+
+    document.getElementById("qazaPlus").addEventListener("click", () => {
+      state.qaza += 1;
+      saveState();
+      render();
+    });
+
+    document.getElementById("qazaMinus").addEventListener("click", () => {
+      state.qaza = Math.max(0, state.qaza - 1);
+      saveState();
+      render();
+    });
+
+    document.getElementById("tasbihTap").addEventListener("click", () => {
+      state.tasbihCount += 1;
+      saveState();
+      document.getElementById("tasbihNum").textContent = state.tasbihCount;
+    });
+
+    document.getElementById("tasbihReset").addEventListener("click", () => {
+      state.tasbihCount = 0;
+      saveState();
+      document.getElementById("tasbihNum").textContent = 0;
+    });
+
+    document.getElementById("exportBackup").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `muwathabah-backup-${formatDateKey(new Date())}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById("importBackup").addEventListener("click", () => {
+      document.getElementById("importFile").click();
+    });
+
+    document.getElementById("importFile").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        const txt = await file.text();
+        state = sanitizeState(JSON.parse(txt));
+        saveState();
+        render();
+      } catch {}
+      e.target.value = "";
+    });
+
+    populateLocationSelect();
+    saveState();
+    render();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
